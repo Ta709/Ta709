@@ -77,7 +77,6 @@ Currently building tools at the intersection of **aerospace engineering**, **aut
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ta709)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benjaminpark273@gmail.com)
 
 </div>
 
