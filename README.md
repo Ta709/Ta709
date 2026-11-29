@@ -16,16 +16,9 @@ Currently building tools at the intersection of **aerospace engineering**, **aut
 
 | Project | Description | Link |
 |---------|-------------|------|
-| **Virtual GNC** | Simulating Earth-to-Jupiter gravity assists using NASA GMAT for trajectory optimization. | — |
+| **Apogee-workbench** | 3D spacecraft trajectory workbench inspired by NASA Copernicus | [Repository](https://github.com/Ta709/apogee-workbench) |
 | **GMAT Scripting** | Portfolio of my journey of learning GMAT scripting | [Repository](https://github.com/Ta709/GMAT-Mission-Portfolio) |
 | **Community Web Tools** | Bible Reading Tracker and specialized web consoles for community use. | — |
-
----
-
-## Education
-
-**AP Calculus BC** → **Multivariable Calculus & Linear Algebra**
----
 
 ## Tech Stack
 
@@ -39,7 +32,7 @@ Currently building tools at the intersection of **aerospace engineering**, **aut
 |----------|-------|
 | **Simulation** | NASA GMAT, NOS3, COSMOS, 42 |
 | **CAD** | Autodesk Fusion 360 |
-| **Platforms** | GitHub Pages, Linux (Kali, Tsurugi, Tails, BlackArch), Windows 10/11 Pro |
+| **Platforms** | GitHub Pages, Linux (Kali, Tsurugi, Tails, BlackArch), Windows 10/11 Pro / Enterprise |
 | **Community** | TraceLabs |
 
 ---
