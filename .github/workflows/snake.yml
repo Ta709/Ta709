@@ -12,12 +12,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Platane/snk@v3
+      - uses: actions/setup-node@v4
         with:
-          github_user_name: Ta709
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark
-            dist/github-contribution-grid-snake.gif?palette=github-dark
+          node-version: 24
+      - name: Generate snake
+        run: >-
+          npx --yes
+          --package=generate-snake-animation@3.5.0
+          --package=canvas@3.2.0
+          --package=gif-encoder-2@1.0.5
+          --package=gifsicle@5.3.0
+          generate-snake-animation
+          --github_user=Ta709
+          --output=dist/github-contribution-grid-snake.svg?palette=github-dark
+          --output=dist/github-contribution-grid-snake.gif?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
